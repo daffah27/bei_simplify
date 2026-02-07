@@ -1,0 +1,931 @@
+{
+    "draw": 0,
+    "recordsTotal": 132,
+    "recordsFiltered": 132,
+    "data": [
+        {
+            "Code": "AALI",
+            "Name": "Astra Agro Lestari Tbk.",
+            "ListingDate": "1997-12-09T00:00:00",
+            "Shares": 1924688333.0,
+            "ListingBoard": "Utama"
+        },
+        {
+            "Code": "ADES",
+            "Name": "Akasha Wira International Tbk.",
+            "ListingDate": "1994-06-13T00:00:00",
+            "Shares": 589896800.0,
+            "ListingBoard": "Pengembangan"
+        },
+        {
+            "Code": "AISA",
+            "Name": "FKS Food Sejahtera Tbk.",
+            "ListingDate": "1997-06-11T00:00:00",
+            "Shares": 9311800000.0,
+            "ListingBoard": "Utama"
+        },
+        {
+            "Code": "ALTO",
+            "Name": "Tri Banyan Tirta Tbk.",
+            "ListingDate": "2012-07-10T00:00:00",
+            "Shares": 2191870558.0,
+            "ListingBoard": "Pemantauan Khusus"
+        },
+        {
+            "Code": "AMRT",
+            "Name": "Sumber Alfaria Trijaya Tbk.",
+            "ListingDate": "2009-01-15T00:00:00",
+            "Shares": 41524501700.0,
+            "ListingBoard": "Utama"
+        },
+        {
+            "Code": "ANJT",
+            "Name": "Austindo Nusantara Jaya Tbk.",
+            "ListingDate": "2013-05-08T00:00:00",
+            "Shares": 3354175000.0,
+            "ListingBoard": "Pengembangan"
+        },
+        {
+            "Code": "BISI",
+            "Name": "BISI International Tbk.",
+            "ListingDate": "2007-05-28T00:00:00",
+            "Shares": 3000000000.0,
+            "ListingBoard": "Utama"
+        },
+        {
+            "Code": "BTEK",
+            "Name": "Bumi Teknokultura Unggul Tbk",
+            "ListingDate": "2004-05-14T00:00:00",
+            "Shares": 46277496376.0,
+            "ListingBoard": "Pemantauan Khusus"
+        },
+        {
+            "Code": "BUDI",
+            "Name": "Budi Starch & Sweetener Tbk.",
+            "ListingDate": "1995-05-08T00:00:00",
+            "Shares": 4498997362.0,
+            "ListingBoard": "Utama"
+        },
+        {
+            "Code": "BWPT",
+            "Name": "Eagle High Plantations Tbk.",
+            "ListingDate": "2009-10-27T00:00:00",
+            "Shares": 31525291000.0,
+            "ListingBoard": "Utama"
+        },
+        {
+            "Code": "CEKA",
+            "Name": "Wilmar Cahaya Indonesia Tbk.",
+            "ListingDate": "1996-07-09T00:00:00",
+            "Shares": 595000000.0,
+            "ListingBoard": "Pengembangan"
+        },
+        {
+            "Code": "CPIN",
+            "Name": "Charoen Pokphand Indonesia Tbk",
+            "ListingDate": "1991-03-18T00:00:00",
+            "Shares": 16398000000.0,
+            "ListingBoard": "Utama"
+        },
+        {
+            "Code": "CPRO",
+            "Name": "Central Proteina Prima Tbk.",
+            "ListingDate": "2006-11-28T00:00:00",
+            "Shares": 59572382787.0,
+            "ListingBoard": "Pengembangan"
+        },
+        {
+            "Code": "DLTA",
+            "Name": "Delta Djakarta Tbk.",
+            "ListingDate": "1984-02-27T00:00:00",
+            "Shares": 800659050.0,
+            "ListingBoard": "Utama"
+        },
+        {
+            "Code": "DSFI",
+            "Name": "Dharma Samudera Fishing Indust",
+            "ListingDate": "2000-03-24T00:00:00",
+            "Shares": 1857135500.0,
+            "ListingBoard": "Pengembangan"
+        },
+        {
+            "Code": "DSNG",
+            "Name": "Dharma Satya Nusantara Tbk.",
+            "ListingDate": "2013-06-14T00:00:00",
+            "Shares": 10599842400.0,
+            "ListingBoard": "Utama"
+        },
+        {
+            "Code": "EPMT",
+            "Name": "Enseval Putera Megatrading Tbk",
+            "ListingDate": "1994-08-01T00:00:00",
+            "Shares": 2708640000.0,
+            "ListingBoard": "Pengembangan"
+        },
+        {
+            "Code": "FISH",
+            "Name": "FKS Multi Agro Tbk.",
+            "ListingDate": "2002-01-18T00:00:00",
+            "Shares": 4800000000.0,
+            "ListingBoard": "Pengembangan"
+        },
+        {
+            "Code": "GGRM",
+            "Name": "Gudang Garam Tbk.",
+            "ListingDate": "1990-08-27T00:00:00",
+            "Shares": 1924088000.0,
+            "ListingBoard": "Utama"
+        },
+        {
+            "Code": "GOLL",
+            "Name": "Golden Plantation Tbk.",
+            "ListingDate": "2014-12-23T00:00:00",
+            "Shares": 3665000759.0,
+            "ListingBoard": "Pemantauan Khusus"
+        },
+        {
+            "Code": "GZCO",
+            "Name": "Gozco Plantations Tbk.",
+            "ListingDate": "2008-05-15T00:00:00",
+            "Shares": 6000000000.0,
+            "ListingBoard": "Pengembangan"
+        },
+        {
+            "Code": "HERO",
+            "Name": "DFI Retail Nusantara Tbk.",
+            "ListingDate": "1989-08-21T00:00:00",
+            "Shares": 4183634000.0,
+            "ListingBoard": "Pengembangan"
+        },
+        {
+            "Code": "HMSP",
+            "Name": "H.M. Sampoerna Tbk.",
+            "ListingDate": "1990-08-15T00:00:00",
+            "Shares": 116318076900.0,
+            "ListingBoard": "Utama"
+        },
+        {
+            "Code": "ICBP",
+            "Name": "Indofood CBP Sukses Makmur Tbk",
+            "ListingDate": "2010-10-07T00:00:00",
+            "Shares": 11661908000.0,
+            "ListingBoard": "Utama"
+        },
+        {
+            "Code": "INDF",
+            "Name": "Indofood Sukses Makmur Tbk.",
+            "ListingDate": "1994-07-14T00:00:00",
+            "Shares": 8780426500.0,
+            "ListingBoard": "Utama"
+        },
+        {
+            "Code": "JAWA",
+            "Name": "Jaya Agra Wattie Tbk.",
+            "ListingDate": "2011-05-30T00:00:00",
+            "Shares": 16232951842.0,
+            "ListingBoard": "Pengembangan"
+        },
+        {
+            "Code": "JPFA",
+            "Name": "Japfa Comfeed Indonesia Tbk.",
+            "ListingDate": "1989-10-23T00:00:00",
+            "Shares": 11726575201.0,
+            "ListingBoard": "Utama"
+        },
+        {
+            "Code": "LAPD",
+            "Name": "Leyand International Tbk.",
+            "ListingDate": "2001-07-17T00:00:00",
+            "Shares": 3966350139.0,
+            "ListingBoard": "Pengembangan"
+        },
+        {
+            "Code": "LSIP",
+            "Name": "PP London Sumatra Indonesia Tb",
+            "ListingDate": "1996-07-05T00:00:00",
+            "Shares": 6819963965.0,
+            "ListingBoard": "Utama"
+        },
+        {
+            "Code": "MAGP",
+            "Name": "Multi Agro Gemilang Plantation",
+            "ListingDate": "2013-01-16T00:00:00",
+            "Shares": 9000000004.0,
+            "ListingBoard": "Pemantauan Khusus"
+        },
+        {
+            "Code": "MAIN",
+            "Name": "Malindo Feedmill Tbk.",
+            "ListingDate": "2006-02-10T00:00:00",
+            "Shares": 2238750000.0,
+            "ListingBoard": "Utama"
+        },
+        {
+            "Code": "MBTO",
+            "Name": "Martina Berto Tbk.",
+            "ListingDate": "2011-01-13T00:00:00",
+            "Shares": 1070000000.0,
+            "ListingBoard": "Pengembangan"
+        },
+        {
+            "Code": "MIDI",
+            "Name": "Midi Utama Indonesia Tbk.",
+            "ListingDate": "2010-11-30T00:00:00",
+            "Shares": 33435294800.0,
+            "ListingBoard": "Utama"
+        },
+        {
+            "Code": "MLBI",
+            "Name": "Multi Bintang Indonesia Tbk.",
+            "ListingDate": "1981-12-15T00:00:00",
+            "Shares": 2107000000.0,
+            "ListingBoard": "Utama"
+        },
+        {
+            "Code": "MLPL",
+            "Name": "Multipolar Tbk.",
+            "ListingDate": "1989-11-06T00:00:00",
+            "Shares": 15682323987.0,
+            "ListingBoard": "Utama"
+        },
+        {
+            "Code": "MPPA",
+            "Name": "Matahari Putra Prima Tbk.",
+            "ListingDate": "1992-12-21T00:00:00",
+            "Shares": 12966640084.0,
+            "ListingBoard": "Pengembangan"
+        },
+        {
+            "Code": "MRAT",
+            "Name": "Mustika Ratu Tbk.",
+            "ListingDate": "1995-07-27T00:00:00",
+            "Shares": 428000000.0,
+            "ListingBoard": "Pengembangan"
+        },
+        {
+            "Code": "MYOR",
+            "Name": "Mayora Indah Tbk.",
+            "ListingDate": "1990-07-04T00:00:00",
+            "Shares": 22358699725.0,
+            "ListingBoard": "Utama"
+        },
+        {
+            "Code": "PSDN",
+            "Name": "Prasidha Aneka Niaga Tbk",
+            "ListingDate": "1994-10-18T00:00:00",
+            "Shares": 1440000000.0,
+            "ListingBoard": "Pengembangan"
+        },
+        {
+            "Code": "RANC",
+            "Name": "Supra Boga Lestari Tbk.",
+            "ListingDate": "2012-06-07T00:00:00",
+            "Shares": 1564487500.0,
+            "ListingBoard": "Pengembangan"
+        },
+        {
+            "Code": "ROTI",
+            "Name": "Nippon Indosari Corpindo Tbk.",
+            "ListingDate": "2010-06-28T00:00:00",
+            "Shares": 6186488888.0,
+            "ListingBoard": "Pengembangan"
+        },
+        {
+            "Code": "SDPC",
+            "Name": "Millennium Pharmacon Internati",
+            "ListingDate": "1990-05-07T00:00:00",
+            "Shares": 1274000000.0,
+            "ListingBoard": "Pengembangan"
+        },
+        {
+            "Code": "SGRO",
+            "Name": "Prime Agri Resources Tbk.",
+            "ListingDate": "2007-06-18T00:00:00",
+            "Shares": 1818622000.0,
+            "ListingBoard": "Utama"
+        },
+        {
+            "Code": "SIMP",
+            "Name": "Salim Ivomas Pratama Tbk.",
+            "ListingDate": "2011-06-09T00:00:00",
+            "Shares": 15501310000.0,
+            "ListingBoard": "Utama"
+        },
+        {
+            "Code": "SIPD",
+            "Name": "Sreeya Sewu Indonesia Tbk.",
+            "ListingDate": "1996-12-27T00:00:00",
+            "Shares": 1839102056.0,
+            "ListingBoard": "Pemantauan Khusus"
+        },
+        {
+            "Code": "SKBM",
+            "Name": "Sekar Bumi Tbk.",
+            "ListingDate": "2012-09-28T00:00:00",
+            "Shares": 1730103217.0,
+            "ListingBoard": "Pengembangan"
+        },
+        {
+            "Code": "SKLT",
+            "Name": "Sekar Laut Tbk.",
+            "ListingDate": "1993-09-08T00:00:00",
+            "Shares": 6907405000.0,
+            "ListingBoard": "Pengembangan"
+        },
+        {
+            "Code": "SMAR",
+            "Name": "Sinar Mas Agro Resources and T",
+            "ListingDate": "1992-11-20T00:00:00",
+            "Shares": 2872193366.0,
+            "ListingBoard": "Utama"
+        },
+        {
+            "Code": "SSMS",
+            "Name": "Sawit Sumbermas Sarana Tbk.",
+            "ListingDate": "2013-12-12T00:00:00",
+            "Shares": 9525000000.0,
+            "ListingBoard": "Utama"
+        },
+        {
+            "Code": "STTP",
+            "Name": "Siantar Top Tbk.",
+            "ListingDate": "1996-12-16T00:00:00",
+            "Shares": 1310000000.0,
+            "ListingBoard": "Pengembangan"
+        },
+        {
+            "Code": "TBLA",
+            "Name": "Tunas Baru Lampung Tbk.",
+            "ListingDate": "2000-02-14T00:00:00",
+            "Shares": 6025373372.0,
+            "ListingBoard": "Utama"
+        },
+        {
+            "Code": "TCID",
+            "Name": "Mandom Indonesia Tbk.",
+            "ListingDate": "1993-09-30T00:00:00",
+            "Shares": 402133334.0,
+            "ListingBoard": "Pengembangan"
+        },
+        {
+            "Code": "TGKA",
+            "Name": "Tigaraksa Satria Tbk.",
+            "ListingDate": "1990-06-11T00:00:00",
+            "Shares": 918492750.0,
+            "ListingBoard": "Pengembangan"
+        },
+        {
+            "Code": "ULTJ",
+            "Name": "Ultrajaya Milk Industry & Trad",
+            "ListingDate": "1990-07-02T00:00:00",
+            "Shares": 10398175200.0,
+            "ListingBoard": "Utama"
+        },
+        {
+            "Code": "UNSP",
+            "Name": "Bakrie Sumatera Plantations Tb",
+            "ListingDate": "1990-03-06T00:00:00",
+            "Shares": 2500162344.0,
+            "ListingBoard": "Pemantauan Khusus"
+        },
+        {
+            "Code": "UNVR",
+            "Name": "Unilever Indonesia Tbk.",
+            "ListingDate": "1982-01-11T00:00:00",
+            "Shares": 38150000000.0,
+            "ListingBoard": "Utama"
+        },
+        {
+            "Code": "WAPO",
+            "Name": "Wahana Pronatural Tbk.",
+            "ListingDate": "2001-06-22T00:00:00",
+            "Shares": 1240923111.0,
+            "ListingBoard": "Pengembangan"
+        },
+        {
+            "Code": "WICO",
+            "Name": "Wicaksana Overseas Internation",
+            "ListingDate": "1994-08-08T00:00:00",
+            "Shares": 2393710348.0,
+            "ListingBoard": "Pemantauan Khusus"
+        },
+        {
+            "Code": "WIIM",
+            "Name": "Wismilak Inti Makmur Tbk.",
+            "ListingDate": "2012-12-18T00:00:00",
+            "Shares": 2099873760.0,
+            "ListingBoard": "Utama"
+        },
+        {
+            "Code": "DAYA",
+            "Name": "Duta Intidaya Tbk.",
+            "ListingDate": "2016-06-28T00:00:00",
+            "Shares": 2420547025.0,
+            "ListingBoard": "Pengembangan"
+        },
+        {
+            "Code": "DPUM",
+            "Name": "Dua Putra Utama Makmur Tbk.",
+            "ListingDate": "2015-12-08T00:00:00",
+            "Shares": 4175000000.0,
+            "ListingBoard": "Pengembangan"
+        },
+        {
+            "Code": "KINO",
+            "Name": "Kino Indonesia Tbk.",
+            "ListingDate": "2015-12-11T00:00:00",
+            "Shares": 1428571500.0,
+            "ListingBoard": "Pengembangan"
+        },
+        {
+            "Code": "CLEO",
+            "Name": "Sariguna Primatirta Tbk.",
+            "ListingDate": "2017-05-05T00:00:00",
+            "Shares": 24000000000.0,
+            "ListingBoard": "Utama"
+        },
+        {
+            "Code": "HOKI",
+            "Name": "Buyung Poetra Sembada Tbk.",
+            "ListingDate": "2017-06-22T00:00:00",
+            "Shares": 9677752680.0,
+            "ListingBoard": "Pengembangan"
+        },
+        {
+            "Code": "CAMP",
+            "Name": "Campina Ice Cream Industry Tbk",
+            "ListingDate": "2017-12-19T00:00:00",
+            "Shares": 5885000000.0,
+            "ListingBoard": "Pengembangan"
+        },
+        {
+            "Code": "PCAR",
+            "Name": "Prima Cakrawala Abadi Tbk.",
+            "ListingDate": "2017-12-29T00:00:00",
+            "Shares": 1166666700.0,
+            "ListingBoard": "Pemantauan Khusus"
+        },
+        {
+            "Code": "MGRO",
+            "Name": "Mahkota Group Tbk.",
+            "ListingDate": "2018-07-12T00:00:00",
+            "Shares": 3554445700.0,
+            "ListingBoard": "Pengembangan"
+        },
+        {
+            "Code": "ANDI",
+            "Name": "Andira Agro Tbk.",
+            "ListingDate": "2018-08-16T00:00:00",
+            "Shares": 9350000000.0,
+            "ListingBoard": "Pemantauan Khusus"
+        },
+        {
+            "Code": "GOOD",
+            "Name": "Garudafood Putra Putri Jaya Tb",
+            "ListingDate": "2018-10-10T00:00:00",
+            "Shares": 36897901455.0,
+            "ListingBoard": "Utama"
+        },
+        {
+            "Code": "FOOD",
+            "Name": "Sentra Food Indonesia Tbk.",
+            "ListingDate": "2019-01-08T00:00:00",
+            "Shares": 650000000.0,
+            "ListingBoard": "Pemantauan Khusus"
+        },
+        {
+            "Code": "BEEF",
+            "Name": "Estika Tata Tiara Tbk.",
+            "ListingDate": "2019-01-10T00:00:00",
+            "Shares": 8120249598.0,
+            "ListingBoard": "Pengembangan"
+        },
+        {
+            "Code": "COCO",
+            "Name": "Wahana Interfood Nusantara Tbk",
+            "ListingDate": "2019-03-20T00:00:00",
+            "Shares": 3559455924.0,
+            "ListingBoard": "Pemantauan Khusus"
+        },
+        {
+            "Code": "ITIC",
+            "Name": "Indonesian Tobacco Tbk.",
+            "ListingDate": "2019-07-04T00:00:00",
+            "Shares": 940720000.0,
+            "ListingBoard": "Pengembangan"
+        },
+        {
+            "Code": "KEJU",
+            "Name": "Mulia Boga Raya Tbk.",
+            "ListingDate": "2019-11-25T00:00:00",
+            "Shares": 5624999999.0,
+            "ListingBoard": "Utama"
+        },
+        {
+            "Code": "PSGO",
+            "Name": "Palma Serasih Tbk.",
+            "ListingDate": "2019-11-25T00:00:00",
+            "Shares": 18850000000.0,
+            "ListingBoard": "Utama"
+        },
+        {
+            "Code": "AGAR",
+            "Name": "Asia Sejahtera Mina Tbk.",
+            "ListingDate": "2019-12-02T00:00:00",
+            "Shares": 1000000000.0,
+            "ListingBoard": "Pengembangan"
+        },
+        {
+            "Code": "UCID",
+            "Name": "Uni-Charm Indonesia Tbk.",
+            "ListingDate": "2019-12-20T00:00:00",
+            "Shares": 4156572300.0,
+            "ListingBoard": "Utama"
+        },
+        {
+            "Code": "CSRA",
+            "Name": "Cisadane Sawit Raya Tbk.",
+            "ListingDate": "2020-01-09T00:00:00",
+            "Shares": 2050000000.0,
+            "ListingBoard": "Utama"
+        },
+        {
+            "Code": "DMND",
+            "Name": "Diamond Food Indonesia Tbk.",
+            "ListingDate": "2020-01-22T00:00:00",
+            "Shares": 9468359000.0,
+            "ListingBoard": "Pengembangan"
+        },
+        {
+            "Code": "IKAN",
+            "Name": "Era Mandiri Cemerlang Tbk.",
+            "ListingDate": "2020-02-12T00:00:00",
+            "Shares": 833333000.0,
+            "ListingBoard": "Pengembangan"
+        },
+        {
+            "Code": "PGUN",
+            "Name": "Pradiksi Gunatama Tbk.",
+            "ListingDate": "2020-07-07T00:00:00",
+            "Shares": 5737848882.0,
+            "ListingBoard": "Pengembangan"
+        },
+        {
+            "Code": "PNGO",
+            "Name": "Pinago Utama Tbk.",
+            "ListingDate": "2020-08-31T00:00:00",
+            "Shares": 781250000.0,
+            "ListingBoard": "Utama"
+        },
+        {
+            "Code": "KMDS",
+            "Name": "Kurniamitra Duta Sentosa Tbk.",
+            "ListingDate": "2020-09-07T00:00:00",
+            "Shares": 800000000.0,
+            "ListingBoard": "Pengembangan"
+        },
+        {
+            "Code": "ENZO",
+            "Name": "Morenzo Abadi Perkasa Tbk.",
+            "ListingDate": "2020-09-14T00:00:00",
+            "Shares": 2162547122.0,
+            "ListingBoard": "Pemantauan Khusus"
+        },
+        {
+            "Code": "VICI",
+            "Name": "Victoria Care Indonesia Tbk.",
+            "ListingDate": "2020-12-17T00:00:00",
+            "Shares": 6708000000.0,
+            "ListingBoard": "Utama"
+        },
+        {
+            "Code": "PMMP",
+            "Name": "Panca Mitra Multiperdana Tbk.",
+            "ListingDate": "2020-12-18T00:00:00",
+            "Shares": 2588300000.0,
+            "ListingBoard": "Pemantauan Khusus"
+        },
+        {
+            "Code": "WMUU",
+            "Name": "Widodo Makmur Unggas Tbk.",
+            "ListingDate": "2021-02-02T00:00:00",
+            "Shares": 12941176500.0,
+            "ListingBoard": "Pemantauan Khusus"
+        },
+        {
+            "Code": "TAPG",
+            "Name": "Triputra Agro Persada Tbk.",
+            "ListingDate": "2021-04-12T00:00:00",
+            "Shares": 19852540000.0,
+            "ListingBoard": "Utama"
+        },
+        {
+            "Code": "FLMC",
+            "Name": "Falmaco Nonwoven Industri Tbk.",
+            "ListingDate": "2021-07-08T00:00:00",
+            "Shares": 781250000.0,
+            "ListingBoard": "Akselerasi"
+        },
+        {
+            "Code": "OILS",
+            "Name": "Indo Oil Perkasa Tbk.",
+            "ListingDate": "2021-09-06T00:00:00",
+            "Shares": 454056563.0,
+            "ListingBoard": "Pengembangan"
+        },
+        {
+            "Code": "BOBA",
+            "Name": "Formosa Ingredient Factory Tbk",
+            "ListingDate": "2021-11-01T00:00:00",
+            "Shares": 1155750000.0,
+            "ListingBoard": "Pengembangan"
+        },
+        {
+            "Code": "CMRY",
+            "Name": "Cisarua Mountain Dairy Tbk.",
+            "ListingDate": "2021-12-06T00:00:00",
+            "Shares": 7934683000.0,
+            "ListingBoard": "Utama"
+        },
+        {
+            "Code": "TAYS",
+            "Name": "Jaya Swarasa Agung Tbk.",
+            "ListingDate": "2021-12-06T00:00:00",
+            "Shares": 1098920000.0,
+            "ListingBoard": "Pengembangan"
+        },
+        {
+            "Code": "WMPP",
+            "Name": "Widodo Makmur Perkasa Tbk.",
+            "ListingDate": "2021-12-06T00:00:00",
+            "Shares": 29419000000.0,
+            "ListingBoard": "Pemantauan Khusus"
+        },
+        {
+            "Code": "IPPE",
+            "Name": "Indo Pureco Pratama Tbk.",
+            "ListingDate": "2021-12-09T00:00:00",
+            "Shares": 4600000000.0,
+            "ListingBoard": "Pemantauan Khusus"
+        },
+        {
+            "Code": "NASI",
+            "Name": "Wahana Inti Makmur Tbk.",
+            "ListingDate": "2021-12-13T00:00:00",
+            "Shares": 807400000.0,
+            "ListingBoard": "Pengembangan"
+        },
+        {
+            "Code": "STAA",
+            "Name": "Sumber Tani Agung Resources Tb",
+            "ListingDate": "2022-03-10T00:00:00",
+            "Shares": 10903372600.0,
+            "ListingBoard": "Utama"
+        },
+        {
+            "Code": "NANO",
+            "Name": "Nanotech Indonesia Global Tbk.",
+            "ListingDate": "2022-03-10T00:00:00",
+            "Shares": 4285440269.0,
+            "ListingBoard": "Akselerasi"
+        },
+        {
+            "Code": "TLDN",
+            "Name": "Teladan Prima Agro Tbk.",
+            "ListingDate": "2022-04-12T00:00:00",
+            "Shares": 12946530200.0,
+            "ListingBoard": "Pengembangan"
+        },
+        {
+            "Code": "IBOS",
+            "Name": "Indo Boga Sukses Tbk.",
+            "ListingDate": "2022-04-25T00:00:00",
+            "Shares": 8065789529.0,
+            "ListingBoard": "Akselerasi"
+        },
+        {
+            "Code": "ASHA",
+            "Name": "Cilacap Samudera Fishing Indus",
+            "ListingDate": "2022-05-27T00:00:00",
+            "Shares": 5000000000.0,
+            "ListingBoard": "Pengembangan"
+        },
+        {
+            "Code": "TRGU",
+            "Name": "Cerestar Indonesia Tbk.",
+            "ListingDate": "2022-07-08T00:00:00",
+            "Shares": 7945412700.0,
+            "ListingBoard": "Utama"
+        },
+        {
+            "Code": "DEWI",
+            "Name": "Dewi Shri Farmindo Tbk.",
+            "ListingDate": "2022-07-18T00:00:00",
+            "Shares": 2000000000.0,
+            "ListingBoard": "Pengembangan"
+        },
+        {
+            "Code": "GULA",
+            "Name": "Aman Agrindo Tbk.",
+            "ListingDate": "2022-08-03T00:00:00",
+            "Shares": 1070362500.0,
+            "ListingBoard": "Pengembangan"
+        },
+        {
+            "Code": "JARR",
+            "Name": "Jhonlin Agro Raya Tbk.",
+            "ListingDate": "2022-08-04T00:00:00",
+            "Shares": 9230665050.0,
+            "ListingBoard": "Utama"
+        },
+        {
+            "Code": "AMMS",
+            "Name": "Agung Menjangan Mas Tbk.",
+            "ListingDate": "2022-08-04T00:00:00",
+            "Shares": 1235296802.0,
+            "ListingBoard": "Akselerasi"
+        },
+        {
+            "Code": "EURO",
+            "Name": "Estee Gold Feet Tbk.",
+            "ListingDate": "2022-08-08T00:00:00",
+            "Shares": 2548826428.0,
+            "ListingBoard": "Akselerasi"
+        },
+        {
+            "Code": "BUAH",
+            "Name": "Segar Kumala Indonesia Tbk.",
+            "ListingDate": "2022-08-09T00:00:00",
+            "Shares": 2000000000.0,
+            "ListingBoard": "Pengembangan"
+        },
+        {
+            "Code": "CRAB",
+            "Name": "Toba Surimi Industries Tbk.",
+            "ListingDate": "2022-08-10T00:00:00",
+            "Shares": 1950000000.0,
+            "ListingBoard": "Pengembangan"
+        },
+        {
+            "Code": "CBUT",
+            "Name": "Citra Borneo Utama Tbk.",
+            "ListingDate": "2022-11-08T00:00:00",
+            "Shares": 3125000000.0,
+            "ListingBoard": "Pengembangan"
+        },
+        {
+            "Code": "MKTR",
+            "Name": "Menthobi Karyatama Raya Tbk.",
+            "ListingDate": "2022-11-08T00:00:00",
+            "Shares": 12060428584.0,
+            "ListingBoard": "Utama"
+        },
+        {
+            "Code": "SOUL",
+            "Name": "Mitra Tirta Buwana Tbk.",
+            "ListingDate": "2023-01-06T00:00:00",
+            "Shares": 1082526223.0,
+            "ListingBoard": "Akselerasi"
+        },
+        {
+            "Code": "BEER",
+            "Name": "Jobubu Jarum Minahasa Tbk.",
+            "ListingDate": "2023-01-06T00:00:00",
+            "Shares": 4000000000.0,
+            "ListingBoard": "Pengembangan"
+        },
+        {
+            "Code": "WINE",
+            "Name": "Hatten Bali Tbk.",
+            "ListingDate": "2023-01-10T00:00:00",
+            "Shares": 2710000000.0,
+            "ListingBoard": "Pengembangan"
+        },
+        {
+            "Code": "NAYZ",
+            "Name": "Hassana Boga Sejahtera Tbk.",
+            "ListingDate": "2023-02-06T00:00:00",
+            "Shares": 2550011472.0,
+            "ListingBoard": "Akselerasi"
+        },
+        {
+            "Code": "NSSS",
+            "Name": "Nusantara Sawit Sejahtera Tbk.",
+            "ListingDate": "2023-03-10T00:00:00",
+            "Shares": 23801568645.0,
+            "ListingBoard": "Pengembangan"
+        },
+        {
+            "Code": "MAXI",
+            "Name": "Maxindo Karya Anugerah Tbk.",
+            "ListingDate": "2023-06-12T00:00:00",
+            "Shares": 9610099981.0,
+            "ListingBoard": "Pengembangan"
+        },
+        {
+            "Code": "GRPM",
+            "Name": "Graha Prima Mentari Tbk.",
+            "ListingDate": "2023-07-10T00:00:00",
+            "Shares": 1545150580.0,
+            "ListingBoard": "Akselerasi"
+        },
+        {
+            "Code": "TGUK",
+            "Name": "Platinum Wahab Nusantara Tbk.",
+            "ListingDate": "2023-07-10T00:00:00",
+            "Shares": 3571451815.0,
+            "ListingBoard": "Pemantauan Khusus"
+        },
+        {
+            "Code": "PTPS",
+            "Name": "Pulau Subur Tbk.",
+            "ListingDate": "2023-10-09T00:00:00",
+            "Shares": 2167514856.0,
+            "ListingBoard": "Pengembangan"
+        },
+        {
+            "Code": "STRK",
+            "Name": "Lovina Beach Brewery Tbk.",
+            "ListingDate": "2023-10-10T00:00:00",
+            "Shares": 10721835562.0,
+            "ListingBoard": "Pengembangan"
+        },
+        {
+            "Code": "UDNG",
+            "Name": "Agro Bahari Nusantara Tbk.",
+            "ListingDate": "2023-10-31T00:00:00",
+            "Shares": 1750040072.0,
+            "ListingBoard": "Akselerasi"
+        },
+        {
+            "Code": "AYAM",
+            "Name": "Janu Putra Sejahtera Tbk.",
+            "ListingDate": "2023-11-30T00:00:00",
+            "Shares": 4000000000.0,
+            "ListingBoard": "Pengembangan"
+        },
+        {
+            "Code": "ISEA",
+            "Name": "Indo American Seafoods Tbk.",
+            "ListingDate": "2024-07-08T00:00:00",
+            "Shares": 1390013370.0,
+            "ListingBoard": "Pengembangan"
+        },
+        {
+            "Code": "GUNA",
+            "Name": "Gunanusa Eramandiri Tbk.",
+            "ListingDate": "2024-07-09T00:00:00",
+            "Shares": 2500000000.0,
+            "ListingBoard": "Pengembangan"
+        },
+        {
+            "Code": "NEST",
+            "Name": "Esta Indonesia Tbk.",
+            "ListingDate": "2024-08-08T00:00:00",
+            "Shares": 4112500000.0,
+            "ListingBoard": "Pengembangan"
+        },
+        {
+            "Code": "BRRC",
+            "Name": "Raja Roti Cemerlang Tbk.",
+            "ListingDate": "2025-01-09T00:00:00",
+            "Shares": 994603036.0,
+            "ListingBoard": "Pengembangan"
+        },
+        {
+            "Code": "RLCO",
+            "Name": "Abadi Lestari Indonesia Tbk.",
+            "ListingDate": "2025-12-08T00:00:00",
+            "Shares": 3125000000.0,
+            "ListingBoard": "Pemantauan Khusus"
+        },
+        {
+            "Code": "YUPI",
+            "Name": "Yupi Indo Jelly Gum Tbk.",
+            "ListingDate": "2025-03-25T00:00:00",
+            "Shares": 8544488700.0,
+            "ListingBoard": "Utama"
+        },
+        {
+            "Code": "FORE",
+            "Name": "Fore Kopi Indonesia Tbk.",
+            "ListingDate": "2025-04-14T00:00:00",
+            "Shares": 8918359270.0,
+            "ListingBoard": "Pengembangan"
+        },
+        {
+            "Code": "MSJA",
+            "Name": "Multi Spunindo Jaya Tbk.",
+            "ListingDate": "2024-01-10T00:00:00",
+            "Shares": 5882352900.0,
+            "ListingBoard": "Pengembangan"
+        },
+        {
+            "Code": "FAPA",
+            "Name": "FAP Agri Tbk.",
+            "ListingDate": "2021-01-04T00:00:00",
+            "Shares": 3629411800.0,
+            "ListingBoard": "Pengembangan"
+        }
+    ]
+}
